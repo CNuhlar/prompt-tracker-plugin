@@ -11,7 +11,7 @@
       "name": "prompt-tracker",
       "description": "Tracks user prompts and the code diffs they produce. Logs every Claude Code turn that results in file changes as JSONL for accuracy analysis.",
       "category": "productivity",
-      "source": "."
+      "source": "./plugins/prompt-tracker"
     }
   ]
 }
