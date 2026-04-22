@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "prompt-tracker-marketplace",
+  "description": "Prompt tracking and accuracy analysis plugins for Claude Code",
+  "owner": {
+    "name": "Can Nuhlar",
+    "email": "cannuhlar@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "prompt-tracker",
+      "description": "Tracks user prompts and the code diffs they produce. Logs every Claude Code turn that results in file changes as JSONL for accuracy analysis.",
+      "category": "productivity",
+      "source": "."
+    }
+  ]
+}
